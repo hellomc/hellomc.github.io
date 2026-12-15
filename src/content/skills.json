@@ -1,0 +1,64 @@
+[
+  {
+    "id": "genai",
+    "label": "Generative AI and agentic workflows",
+    "skills": ["LLM API integration", "prompt engineering", "agent orchestration", "Claude Code"]
+  },
+  {
+    "id": "backend",
+    "label": "Backend and integration",
+    "skills": ["Python", "SQL", "REST API design and integration", "webhooks", "PostgreSQL"]
+  },
+  {
+    "id": "cloud",
+    "label": "Cloud, CI/CD and MLOps",
+    "skills": [
+      "AWS (EC2, RDS, S3)",
+      "Docker",
+      "CI/CD",
+      "MLflow",
+      "Git and GitHub",
+      "reproducible workflows"
+    ]
+  },
+  {
+    "id": "nlp-ml",
+    "label": "NLP and machine learning",
+    "skills": [
+      "PyTorch",
+      "transformer and sequence-to-sequence models",
+      "regression",
+      "PCA and t-SNE",
+      "XGBoost",
+      "Random Forest"
+    ]
+  },
+  {
+    "id": "security",
+    "label": "AI security and data privacy",
+    "skills": [
+      "Input and output guardrails",
+      "PII redaction",
+      "AI data-lifecycle risk assessment",
+      "malicious network traffic detection",
+      "cryptography CTF challenges"
+    ]
+  },
+  {
+    "id": "frontend",
+    "label": "Frontend",
+    "skills": ["React", "JavaScript", "HTML and CSS"]
+  },
+  {
+    "id": "delivery",
+    "label": "Requirements and delivery",
+    "skills": [
+      "Requirements gathering",
+      "user stories",
+      "workflows",
+      "technical documentation",
+      "Agile",
+      "cross-functional collaboration"
+    ]
+  }
+]

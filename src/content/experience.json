@@ -1,0 +1,147 @@
+[
+  {
+    "id": "freelance",
+    "title": "AI / Software Engineer (Freelance)",
+    "org": "Independent",
+    "place": "Remote",
+    "start": "2024-08",
+    "end": "present",
+    "bullets": [
+      {
+        "text": "Architected and shipped an agentic document pipeline for a real estate brokerage: a webhook-triggered workflow calls an LLM API through REST endpoints to extract and evaluate transaction records and return plain-language summaries in under 60 seconds, replacing 2+ hours of manual review per transaction.",
+        "skills": []
+      },
+      {
+        "text": "Built the production web application from requirements through launch: responsive React front end, PostgreSQL data layer and REST APIs.",
+        "skills": ["React", "PostgreSQL"]
+      },
+      {
+        "text": "Designed input and output guardrails that block PII exposure in LLM calls, meeting the client's data-privacy requirements for financial and transaction documents.",
+        "skills": ["Input and output guardrails"]
+      },
+      {
+        "text": "Scoped the product directly with brokerage ownership, turning an ambiguous operational bottleneck into prioritized production deliverables with no intermediate PM or written spec.",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "id": "mileva",
+    "title": "AI Security Fellow",
+    "org": "Mileva Security Labs",
+    "place": "Remote",
+    "start": "2026-05",
+    "end": "2026-07",
+    "bullets": [
+      {
+        "text": "Selected for a competitive fellowship building applied AI security expertise for consulting and client training engagements.",
+        "skills": []
+      },
+      {
+        "text": "Assessed AI data-lifecycle risks in an IoT robot vacuum case study, mapping where bias, data poisoning and data leakage can enter and which defense-in-depth controls belong at each stage of training and deployment.",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "id": "security-researcher",
+    "title": "Independent Security Researcher",
+    "org": "Self-employed",
+    "start": "2023-08",
+    "end": "present",
+    "bullets": [
+      {
+        "text": "Completed hands-on security labs across web, network and system-level threat domains as a WiCyS x SANS Security Training Scholar (Tiers 1 and 2), applying hypothesis-driven approaches to ambiguous security problems.",
+        "skills": []
+      },
+      {
+        "text": "Examined AI security risks, including prompt injection and data poisoning, as a WISP Hacker Summer Camp Scholar for Black Hat USA.",
+        "skills": []
+      },
+      {
+        "text": "Competed in CTF-style cryptography and adversarial security challenges over three years at DEF CON, as shown on the DEF CON project card.",
+        "skills": []
+      },
+      {
+        "text": "Member of the Align community (align-sec.org), focused on AI security research.",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "id": "georgia-tech-ta",
+    "title": "Graduate Teaching Assistant (Instructional Associate), Knowledge-Based AI",
+    "org": "Georgia Institute of Technology",
+    "place": "Remote",
+    "start": "2022-08",
+    "end": "present",
+    "bullets": [
+      {
+        "text": "Evaluated AI agent assignments and gave clear technical feedback to 130+ graduate students.",
+        "skills": []
+      },
+      {
+        "text": "Rewrote assignment prompts and instructions, building a reusable prompt and template library that reduced student errors by 15% and grading time by 20%.",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "id": "correlation-one",
+    "title": "Data Science Fellow",
+    "org": "Data Science For All / Correlation One",
+    "place": "Remote",
+    "start": "2022-06",
+    "end": "2022-08",
+    "bullets": [
+      {
+        "text": "Earned the Most Distinguished Project honor for ingesting Chicago Transit Authority API data and applying PCA, t-SNE and regression modeling in Python to relate subway maintenance schedules to surface traffic congestion.",
+        "skills": ["Python", "regression"]
+      },
+      {
+        "text": "Ran exploratory data analysis, SQL extraction and statistical hypothesis testing to produce actionable municipal operational recommendations.",
+        "skills": ["SQL"]
+      }
+    ]
+  },
+  {
+    "id": "code-ninjas",
+    "title": "Code Instructor",
+    "org": "Code Ninjas",
+    "place": "Rancho Bernardo, CA",
+    "start": "2019-04",
+    "end": "2019-12",
+    "bullets": [
+      {
+        "text": "Taught coding fundamentals using Scratch and JavaScript to students ages 7 to 14.",
+        "skills": ["JavaScript"]
+      },
+      {
+        "text": "Led interactive 30-minute game-building sessions for potential customers.",
+        "skills": []
+      },
+      {
+        "text": "Provided personalized feedback and progress updates to students and parents.",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "id": "acumen",
+    "title": "Technical Information Coordinator",
+    "org": "Acumen, LLC",
+    "place": "Burlingame, CA",
+    "start": "2015-11",
+    "end": "2017-03",
+    "bullets": [
+      {
+        "text": "Coordinated across software developers, QA testers, system administrators and security teams.",
+        "skills": []
+      },
+      {
+        "text": "Produced user stories, workflows, interface prototypes and support documentation using Agile methods in a FISMA- and HIPAA-compliant environment.",
+        "skills": ["user stories", "workflows", "Agile"]
+      }
+    ]
+  }
+]
