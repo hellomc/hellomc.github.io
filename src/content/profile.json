@@ -1,0 +1,27 @@
+{
+  "name": "Michelle Adea",
+  "headline": "AI Engineer",
+  "subtitle": "Production agentic workflows and full-stack delivery",
+  "tagline": "I build AI workflows, and I think hard about how they fail.",
+  "email": "michellecodesaway@gmail.com",
+  "linkedin": "https://linkedin.com/in/michelleadea",
+  "github": "https://github.com/hellomc",
+  "photo": "/images/headshot.webp",
+  "photoAlt": "Michelle Adea smiling, with shoulder-length dark hair and glasses, in front of a teal geometric wallpaper",
+  "bioShort": "AI engineer with an MS in Computer Science (Machine Learning) from Georgia Tech and AWS certifications, specializing in production agentic workflows and full-stack delivery. I turn loosely defined business problems into deployed systems.",
+  "bioLong": "I started in cognitive science, then moved into machine learning because I was curious how computers find patterns in big data. Now I take abstract requirements and turn them into features people can use. When a problem gets hard, I keep digging until I understand what's really going on.",
+  "beyondResume": ["Crocheting Woobles", "Reading fiction"],
+  "openTo": "Full-time and contract roles as a Software Engineer or AI Engineer.",
+  "stats": [
+    {
+      "value": "2+ hours to under 60 seconds",
+      "label": "Document review per real estate transaction"
+    },
+    { "value": "MS, Georgia Tech", "label": "Computer Science (Machine Learning)" },
+    {
+      "value": "2 AWS certifications",
+      "label": "Solutions Architect Associate and Cloud Practitioner"
+    },
+    { "value": "130+ students", "label": "Technical feedback as a TA, Knowledge-Based AI" }
+  ]
+}

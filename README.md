@@ -12,6 +12,13 @@ npm install
 npm run dev
 ```
 
+## Editing content
+
+All copy lives in `src/content/*.json`, typed by `src/content/types.ts`. Adding a role or project means adding an entry to `experience.json` or `projects.json`; `npm run typecheck` and `npm test` catch a bad shape.
+
+- `<TBF by MC>` marks a missing fact. Pushes to `main` fail while any remain; `npm run check-tbf` lists them.
+- `<SOON>` marks content that is safe to ship unfinished. The site shows "To be updated soon" in its place.
+
 ## Checks
 
 ```bash

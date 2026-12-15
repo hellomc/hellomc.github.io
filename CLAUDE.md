@@ -6,3 +6,8 @@
 - Prefer platform features (<dialog>, CSS custom properties) over new dependencies. Ask before adding a dependency.
 - Accessibility is part of done: keyboard works, axe is clean, focus is visible.
 - Never publish personal identifiers or client names.
+
+# Content to fill later
+These ship as `<SOON>` ("To be updated soon") until Michelle supplies them:
+- `projects.json` › DEF CON (`defcon`) › `result`
+- `projects.json` › Chicago transit capstone (`chicago-transit`) › `approach`

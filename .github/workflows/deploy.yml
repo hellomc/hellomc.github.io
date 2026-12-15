@@ -29,6 +29,9 @@ jobs:
       - run: npm run format:check
       - run: npm run typecheck
       - run: npm test
+      # Production only: PR (preview) builds may still contain placeholders.
+      - if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: npm run check-tbf
       - run: npm run build
       - run: npx playwright install --with-deps
       - run: npm run test:e2e

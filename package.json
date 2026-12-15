@@ -12,6 +12,7 @@
     "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "check-tbf": "node scripts/check-tbf.mjs",
     "test:e2e": "playwright test"
   },
   "dependencies": {
