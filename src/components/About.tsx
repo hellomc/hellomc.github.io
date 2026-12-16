@@ -20,7 +20,7 @@ export default function About() {
           </ul>
         </div>
         {/* Decorative (FR-03). A mask recolors the green artwork with the theme's accent. */}
-        <div className={styles.art} aria-hidden="true" />
+        <div className={`${styles.art} no-print`} aria-hidden="true" />
       </div>
     </section>
   );

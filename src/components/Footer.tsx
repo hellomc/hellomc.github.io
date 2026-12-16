@@ -5,7 +5,7 @@ const SPEC = 'https://github.com/hellomc/hellomc.github.io/blob/main/docs/SPEC.m
 
 export default function Footer() {
   return (
-    <footer className={styles.footer}>
+    <footer className={`${styles.footer} no-print`}>
       <div className={`container ${styles.inner}`}>
         <p>
           © {new Date().getFullYear()} {profile.name}

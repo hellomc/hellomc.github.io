@@ -51,7 +51,7 @@ export default function Skills({
             </ul>
           </div>
         ))}
-        <p className={styles.status} aria-live="polite">
+        <p className={`${styles.status} no-print`} aria-live="polite">
           {usesSummary(selected)}
         </p>
       </div>

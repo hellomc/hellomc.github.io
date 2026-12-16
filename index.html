@@ -4,7 +4,53 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Michelle Adea · AI Engineer</title>
-    <meta name="description" content="Michelle Adea, AI Engineer. New site coming soon." />
+    <!-- Head and noscript values mirror src/content/profile.json; tests/unit/seo.test.ts keeps them in step. -->
+    <meta
+      name="description"
+      content="AI Engineer. Production agentic workflows and full-stack delivery. I build AI workflows, and I think hard about how they fail."
+    />
+    <link rel="canonical" href="https://hellomc.github.io/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#06402b" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hellomc.github.io/" />
+    <meta property="og:title" content="Michelle Adea · AI Engineer" />
+    <meta
+      property="og:description"
+      content="AI Engineer. Production agentic workflows and full-stack delivery. I build AI workflows, and I think hard about how they fail."
+    />
+    <meta property="og:image" content="https://hellomc.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Michelle Adea, AI Engineer, with her headshot on a dark green background"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Michelle Adea · AI Engineer" />
+    <meta
+      name="twitter:description"
+      content="AI Engineer. Production agentic workflows and full-stack delivery. I build AI workflows, and I think hard about how they fail."
+    />
+    <meta name="twitter:image" content="https://hellomc.github.io/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Michelle Adea, AI Engineer, with her headshot on a dark green background"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Michelle Adea",
+        "jobTitle": "AI Engineer",
+        "description": "AI Engineer. Production agentic workflows and full-stack delivery. I build AI workflows, and I think hard about how they fail.",
+        "url": "https://hellomc.github.io/",
+        "image": "https://hellomc.github.io/images/headshot.webp",
+        "sameAs": ["https://linkedin.com/in/michelleadea", "https://github.com/hellomc"]
+      }
+    </script>
     <script>
       // Set the theme before first paint: saved choice, else the system setting (FR-10).
       (() => {
@@ -22,6 +68,15 @@
     </script>
   </head>
   <body>
+    <noscript>
+      <h1>Michelle Adea</h1>
+      <p>AI Engineer</p>
+      <ul>
+        <li><a href="mailto:michellecodesaway@gmail.com">michellecodesaway@gmail.com</a></li>
+        <li><a href="https://linkedin.com/in/michelleadea">LinkedIn</a></li>
+        <li><a href="/resume/Michelle-Adea-Resume.pdf">Download resume (PDF)</a></li>
+      </ul>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
