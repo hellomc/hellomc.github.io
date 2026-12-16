@@ -1,0 +1,63 @@
+/* Design tokens from spec §7. Light on :root, dark on [data-theme='dark']. */
+:root {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-alt: #f1f5f9;
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --line: #e2e8f0;
+  --accent: #06402b;
+  --accent-ink: #ffffff;
+  --accent-2: #10b981;
+
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-body: 'Inter Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --text-h1: clamp(2.5rem, 5vw + 1rem, 4rem);
+  --text-h2: clamp(1.75rem, 3vw + 0.5rem, 2.5rem);
+  --text-mono: 0.8125rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+  --space-9: 112px;
+
+  --content-width: 1120px;
+  --gutter: 20px;
+  --band-pad: var(--space-8);
+  --header-h: 64px;
+
+  --radius-card: 12px;
+  --radius-button: 8px;
+  --radius-pill: 999px;
+
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 150ms;
+  --dur: 250ms;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter: 32px;
+    --band-pad: var(--space-9);
+  }
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-alt: #172033;
+  --ink: #f8fafc;
+  --ink-muted: #94a3b8;
+  --line: #334155;
+  --accent: #10b981;
+  --accent-ink: #0f172a;
+  --accent-2: #34d399;
+}
