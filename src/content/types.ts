@@ -57,6 +57,7 @@ export interface Project {
   tagline: string;
   topics: Topic[];
   stack: string[];
+  skills: string[]; // names from skills.json, for cross-highlighting (FR-06)
   problem: string;
   approach: string;
   result: string;

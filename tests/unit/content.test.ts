@@ -39,6 +39,14 @@ describe('content schema', () => {
     expect(unknown).toEqual([]);
   });
 
+  test('every project skill exists in skills.json', () => {
+    const known = new Set(skillGroups.flatMap((g) => g.skills));
+    const unknown = projects.flatMap((p) =>
+      p.skills.filter((s) => !known.has(s)).map((s) => `${p.id}: ${s}`),
+    );
+    expect(unknown).toEqual([]);
+  });
+
   test('project topics and credential kinds are valid', () => {
     for (const p of projects) {
       expect(p.topics.length, p.id).toBeGreaterThan(0);

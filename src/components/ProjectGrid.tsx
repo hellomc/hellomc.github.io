@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { profile, projects } from '../content';
+import { profile, projects, usesSkill } from '../content';
 import { TOPIC_LABELS, TOPICS, type Project, type Topic } from '../content/types';
 import ProjectDialog from './ProjectDialog';
 import Soon from './Soon';
@@ -14,7 +14,7 @@ const HASH_PREFIX = '#project-';
 const idFromHash = () =>
   location.hash.startsWith(HASH_PREFIX) ? location.hash.slice(HASH_PREFIX.length) : null;
 
-export default function ProjectGrid() {
+export default function ProjectGrid({ skill }: { skill: string | null }) {
   const [selected, setSelected] = useState<Set<Topic>>(() => new Set());
   const [openId, setOpenId] = useState<string | null>(null);
   const visible = filterProjects(projects, selected);
@@ -82,6 +82,7 @@ export default function ProjectGrid() {
           <li
             key={project.id}
             className={`${styles.card} ${project.featured ? styles.featured : ''}`}
+            data-uses={(skill !== null && usesSkill(project, skill)) || undefined}
           >
             <div className={styles.body}>
               <div className={styles.eyebrowRow}>
@@ -99,6 +100,9 @@ export default function ProjectGrid() {
                   />
                 )}
               </div>
+              {skill !== null && usesSkill(project, skill) && (
+                <p className="uses-tag">Uses {skill}</p>
+              )}
               <h3 className={styles.title}>
                 <button
                   id={`open-${project.id}`}

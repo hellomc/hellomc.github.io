@@ -19,7 +19,7 @@ test('several topics combine as "any of"', () => {
 });
 
 test('chips filter the grid, update the count and "All" resets', () => {
-  render(<ProjectGrid />);
+  render(<ProjectGrid skill={null} />);
   const all = screen.getByRole('button', { name: 'All' });
   expect(all).toHaveAttribute('aria-pressed', 'true');
   expect(screen.getByText('5 projects')).toBeInTheDocument();
