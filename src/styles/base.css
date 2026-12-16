@@ -98,6 +98,30 @@ a {
   text-decoration: underline;
 }
 
+.tag {
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface-alt);
+  font: 500 var(--text-mono) / 1.6 var(--font-mono);
+}
+
+/* Deferred content (<SOON>): a muted, dashed placeholder (§12). */
+.soon {
+  display: inline-block;
+  padding: var(--space-2) var(--space-4);
+  border: 1px dashed var(--ink-muted);
+  border-radius: var(--radius-button);
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+  font-size: 0.9375rem;
+}
+
+/* Keep the page still behind a modal dialog. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 .skip-link {
   position: absolute;
   top: var(--space-2);

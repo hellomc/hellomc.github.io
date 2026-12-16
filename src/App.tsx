@@ -1,10 +1,10 @@
 import About from './components/About';
 import Header from './components/Header';
 import Hero from './components/Hero';
+import ProjectGrid from './components/ProjectGrid';
 import Timeline from './components/Timeline';
 
 const BANDS = [
-  { id: 'projects', title: 'Projects' },
   { id: 'skills', title: 'Skills and credentials' },
   { id: 'contact', title: 'Resume and contact' },
 ];
@@ -20,6 +20,7 @@ export default function App() {
         <Hero />
         <About />
         <Timeline />
+        <ProjectGrid />
         {BANDS.map((band) => (
           <section
             key={band.id}

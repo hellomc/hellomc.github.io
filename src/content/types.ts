@@ -2,6 +2,13 @@
 
 export const TOPICS = ['agents', 'mlops-cloud', 'security', 'nlp-ml', 'data'] as const;
 export type Topic = (typeof TOPICS)[number];
+export const TOPIC_LABELS: Record<Topic, string> = {
+  agents: 'Agents',
+  'mlops-cloud': 'MLOps and cloud',
+  security: 'Security',
+  'nlp-ml': 'NLP and ML',
+  data: 'Data',
+};
 
 export const CREDENTIAL_KINDS = ['education', 'certification'] as const;
 export type CredentialKind = (typeof CREDENTIAL_KINDS)[number];
