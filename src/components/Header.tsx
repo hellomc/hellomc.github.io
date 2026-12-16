@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { profile } from '../content';
+import { initials, profile } from '../content';
 import { useScrollSpy } from '../hooks/useScrollSpy';
 import ThemeToggle from './ThemeToggle';
 import styles from './Header.module.css';
@@ -13,10 +13,6 @@ const SECTIONS = [
 ];
 // 'top' is watched too, so no link is current while the hero is in view.
 const SPY_IDS = ['top', ...SECTIONS.map((s) => s.id)];
-const initials = profile.name
-  .split(' ')
-  .map((word) => word[0])
-  .join('');
 
 export default function Header() {
   const active = useScrollSpy(SPY_IDS);

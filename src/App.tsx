@@ -1,8 +1,8 @@
+import About from './components/About';
 import Header from './components/Header';
-import { profile } from './content';
+import Hero from './components/Hero';
 
 const BANDS = [
-  { id: 'about', title: 'About' },
   { id: 'experience', title: 'Experience' },
   { id: 'projects', title: 'Projects' },
   { id: 'skills', title: 'Skills and credentials' },
@@ -17,11 +17,8 @@ export default function App() {
       </a>
       <Header />
       <main id="main" tabIndex={-1}>
-        <section id="top" tabIndex={-1} className="container band">
-          <h1>{profile.name}</h1>
-          <p>{profile.headline}</p>
-          <p>New site coming soon.</p>
-        </section>
+        <Hero />
+        <About />
         {BANDS.map((band) => (
           <section
             key={band.id}
