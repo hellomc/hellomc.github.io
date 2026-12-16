@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { roles } from '../content';
+import { roles, usesSkill } from '../content';
 import styles from './Timeline.module.css';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -11,7 +11,7 @@ export function formatDate(value: string) {
   return month ? `${MONTHS[Number(month) - 1]} ${year}` : year;
 }
 
-export default function Timeline() {
+export default function Timeline({ skill }: { skill: string | null }) {
   const [openIds, setOpenIds] = useState(() => new Set([roles[0].id]));
 
   function toggle(id: string) {
@@ -32,8 +32,9 @@ export default function Timeline() {
         {roles.map((role) => {
           const open = openIds.has(role.id);
           const skills = [...new Set(role.bullets.flatMap((bullet) => bullet.skills))];
+          const uses = skill !== null && usesSkill(role, skill);
           return (
-            <li key={role.id} className={styles.item}>
+            <li key={role.id} className={styles.item} data-uses={uses || undefined}>
               {/* Accordion pattern (heading + button with aria-expanded) so the state is announced (FR-04). */}
               <h3 className={styles.heading}>
                 <button
@@ -71,6 +72,7 @@ export default function Timeline() {
                   </svg>
                 </button>
               </h3>
+              {uses && <p className={`uses-tag ${styles.uses}`}>Uses {skill}</p>}
               <div id={`role-${role.id}`} hidden={!open}>
                 <ul className={styles.bullets}>
                   {role.bullets.map((bullet) => (

@@ -25,6 +25,12 @@ export const credentials: Credential[] = credentialsJson.map((c) => ({
   kind: c.kind as CredentialKind,
 }));
 
+// A role uses a skill when one of its bullets is tagged with it; a project, when it lists it (FR-06).
+export const usesSkill = (item: Role | Project, skill: string) =>
+  'bullets' in item
+    ? item.bullets.some((b) => b.skills.includes(skill))
+    : item.skills.includes(skill);
+
 // Monogram for the header and the portrait fallback ("MA").
 export const initials = profile.name
   .split(' ')

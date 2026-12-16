@@ -11,14 +11,14 @@ test('formats month, year-only and present dates', () => {
 });
 
 test('renders every role in content order', () => {
-  render(<Timeline />);
+  render(<Timeline skill={null} />);
   const headings = screen.getAllByRole('heading', { level: 3 });
   expect(headings).toHaveLength(roles.length);
   headings.forEach((heading, i) => expect(heading).toHaveTextContent(roles[i].title));
 });
 
 test('only the newest role starts expanded, and a click toggles a role', () => {
-  render(<Timeline />);
+  render(<Timeline skill={null} />);
   const buttons = screen.getAllByRole('button');
   expect(buttons.map((b) => b.getAttribute('aria-expanded'))).toEqual(
     roles.map((_, i) => String(i === 0)),

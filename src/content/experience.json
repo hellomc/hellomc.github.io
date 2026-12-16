@@ -10,11 +10,21 @@
     "bullets": [
       {
         "text": "Architected and shipped an agentic document pipeline for a real estate brokerage: a webhook-triggered workflow calls an LLM API through REST endpoints to extract and evaluate transaction records and return plain-language summaries in under 60 seconds, replacing 2+ hours of manual review per transaction.",
-        "skills": []
+        "skills": [
+          "LLM API integration",
+          "agent orchestration",
+          "webhooks",
+          "REST API design and integration"
+        ]
       },
       {
         "text": "Built the production web application from requirements through launch: responsive React front end, PostgreSQL data layer and REST APIs.",
-        "skills": ["React", "PostgreSQL"]
+        "skills": [
+          "React",
+          "PostgreSQL",
+          "REST API design and integration",
+          "Requirements gathering"
+        ]
       },
       {
         "text": "Designed input and output guardrails that block PII exposure in LLM calls, meeting the client's data-privacy requirements for financial and transaction documents.",
@@ -22,7 +32,7 @@
       },
       {
         "text": "Scoped the product directly with brokerage ownership, turning an ambiguous operational bottleneck into prioritized production deliverables with no intermediate PM or written spec.",
-        "skills": []
+        "skills": ["Requirements gathering"]
       }
     ]
   },
@@ -41,7 +51,7 @@
       },
       {
         "text": "Assessed AI data-lifecycle risks in an IoT robot vacuum case study, mapping where bias, data poisoning and data leakage can enter and which defense-in-depth controls belong at each stage of training and deployment.",
-        "skills": []
+        "skills": ["AI data-lifecycle risk assessment"]
       }
     ]
   },
@@ -63,7 +73,7 @@
       },
       {
         "text": "Competed in CTF-style cryptography and adversarial security challenges over three years at DEF CON, as shown on the DEF CON project card.",
-        "skills": []
+        "skills": ["cryptography CTF challenges"]
       },
       {
         "text": "Member of the Align community (align-sec.org), focused on AI security research.",
@@ -86,7 +96,7 @@
       },
       {
         "text": "Rewrote assignment prompts and instructions, building a reusable prompt and template library that reduced student errors by 15% and grading time by 20%.",
-        "skills": []
+        "skills": ["prompt engineering"]
       }
     ]
   },
@@ -101,7 +111,7 @@
     "bullets": [
       {
         "text": "Earned the Most Distinguished Project honor for ingesting Chicago Transit Authority API data and applying PCA, t-SNE and regression modeling in Python to relate subway maintenance schedules to surface traffic congestion.",
-        "skills": ["Python", "regression"]
+        "skills": ["Python", "regression", "PCA and t-SNE"]
       },
       {
         "text": "Ran exploratory data analysis, SQL extraction and statistical hypothesis testing to produce actionable municipal operational recommendations.",
@@ -143,11 +153,11 @@
     "bullets": [
       {
         "text": "Coordinated across software developers, QA testers, system administrators and security teams.",
-        "skills": []
+        "skills": ["cross-functional collaboration"]
       },
       {
         "text": "Produced user stories, workflows, interface prototypes and support documentation using Agile methods in a FISMA- and HIPAA-compliant environment.",
-        "skills": ["user stories", "workflows", "Agile"]
+        "skills": ["user stories", "workflows", "Agile", "technical documentation"]
       }
     ]
   }
