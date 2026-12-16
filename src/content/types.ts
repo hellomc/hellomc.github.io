@@ -40,6 +40,7 @@ export interface Role {
   place?: string;
   start: string; // "YYYY-MM" or "YYYY"
   end: string; // "YYYY-MM", "YYYY" or "present"
+  summary: string; // one line shown while the role is collapsed
   bullets: { text: string; skills: string[] }[];
 }
 

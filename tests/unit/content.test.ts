@@ -24,6 +24,13 @@ describe('content schema', () => {
     }
   });
 
+  test('every role has 2 to 4 bullets (FR-04)', () => {
+    for (const r of roles) {
+      expect(r.bullets.length, r.id).toBeGreaterThanOrEqual(2);
+      expect(r.bullets.length, r.id).toBeLessThanOrEqual(4);
+    }
+  });
+
   test('every bullet skill exists in skills.json', () => {
     const known = new Set(skillGroups.flatMap((g) => g.skills));
     const unknown = roles.flatMap((r) =>
