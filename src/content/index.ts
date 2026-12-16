@@ -24,3 +24,9 @@ export const credentials: Credential[] = credentialsJson.map((c) => ({
   ...c,
   kind: c.kind as CredentialKind,
 }));
+
+// Monogram for the header and the portrait fallback ("MA").
+export const initials = profile.name
+  .split(' ')
+  .map((word) => word[0])
+  .join('');
