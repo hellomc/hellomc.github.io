@@ -1,9 +1,9 @@
 import About from './components/About';
 import Header from './components/Header';
 import Hero from './components/Hero';
+import Timeline from './components/Timeline';
 
 const BANDS = [
-  { id: 'experience', title: 'Experience' },
   { id: 'projects', title: 'Projects' },
   { id: 'skills', title: 'Skills and credentials' },
   { id: 'contact', title: 'Resume and contact' },
@@ -19,6 +19,7 @@ export default function App() {
       <main id="main" tabIndex={-1}>
         <Hero />
         <About />
+        <Timeline />
         {BANDS.map((band) => (
           <section
             key={band.id}

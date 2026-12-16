@@ -6,6 +6,7 @@
     "place": "Remote",
     "start": "2024-08",
     "end": "present",
+    "summary": "Agentic document pipeline: 2+ hours of review cut to under 60 seconds",
     "bullets": [
       {
         "text": "Architected and shipped an agentic document pipeline for a real estate brokerage: a webhook-triggered workflow calls an LLM API through REST endpoints to extract and evaluate transaction records and return plain-language summaries in under 60 seconds, replacing 2+ hours of manual review per transaction.",
@@ -32,6 +33,7 @@
     "place": "Remote",
     "start": "2026-05",
     "end": "2026-07",
+    "summary": "AI data-lifecycle risk assessment in an IoT robot vacuum case study",
     "bullets": [
       {
         "text": "Selected for a competitive fellowship building applied AI security expertise for consulting and client training engagements.",
@@ -49,6 +51,7 @@
     "org": "Self-employed",
     "start": "2023-08",
     "end": "present",
+    "summary": "Security labs, AI security research and DEF CON CTF competitions",
     "bullets": [
       {
         "text": "Completed hands-on security labs across web, network and system-level threat domains as a WiCyS x SANS Security Training Scholar (Tiers 1 and 2), applying hypothesis-driven approaches to ambiguous security problems.",
@@ -75,6 +78,7 @@
     "place": "Remote",
     "start": "2022-08",
     "end": "present",
+    "summary": "130+ students, 15% fewer errors, 20% less grading time",
     "bullets": [
       {
         "text": "Evaluated AI agent assignments and gave clear technical feedback to 130+ graduate students.",
@@ -93,6 +97,7 @@
     "place": "Remote",
     "start": "2022-06",
     "end": "2022-08",
+    "summary": "Most Distinguished Project: subway maintenance and surface traffic congestion",
     "bullets": [
       {
         "text": "Earned the Most Distinguished Project honor for ingesting Chicago Transit Authority API data and applying PCA, t-SNE and regression modeling in Python to relate subway maintenance schedules to surface traffic congestion.",
@@ -111,6 +116,7 @@
     "place": "Rancho Bernardo, CA",
     "start": "2019-04",
     "end": "2019-12",
+    "summary": "Taught Scratch and JavaScript to students ages 7 to 14",
     "bullets": [
       {
         "text": "Taught coding fundamentals using Scratch and JavaScript to students ages 7 to 14.",
@@ -133,6 +139,7 @@
     "place": "Burlingame, CA",
     "start": "2015-11",
     "end": "2017-03",
+    "summary": "Agile user stories and documentation in a FISMA and HIPAA environment",
     "bullets": [
       {
         "text": "Coordinated across software developers, QA testers, system administrators and security teams.",
