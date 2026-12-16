@@ -1,0 +1,37 @@
+/* Same green as the contact band (§7). */
+.footer {
+  --accent: var(--on-green-accent);
+  border-top: 1px solid var(--green-line);
+  background: var(--green-band);
+  color: var(--on-green-muted);
+  font-size: 0.9375rem;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+  padding-block: var(--space-6);
+}
+
+.inner p {
+  margin: 0;
+}
+
+.inner a {
+  color: var(--accent);
+}
+
+.top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  min-height: 44px;
+  text-decoration: none;
+}
+
+.top:hover {
+  text-decoration: underline;
+}

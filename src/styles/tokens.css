@@ -10,6 +10,12 @@
   --accent: #06402b;
   --accent-ink: #ffffff;
   --accent-2: #10b981;
+  /* Contact band and footer, same in both themes (§7). */
+  --green-band: #06402b;
+  --green-deep: #042f20;
+  --green-line: #1f5a43;
+  --on-green-muted: #cbd5e1;
+  --on-green-accent: #10b981;
 
   --font-display: 'Fraunces Variable', Georgia, serif;
   --font-body: 'Inter Variable', system-ui, sans-serif;
