@@ -399,17 +399,17 @@ Build in eleven small phases, one branch and pull request each. Start by exporti
 
 The site launches when every box below is ticked.
 
-- [ ] All P0 requirements (FR-01 to FR-08) pass their acceptance criteria.
-- [ ] P1 requirements are shipped, or deferred in the README with a reason.
-- [ ] No `<TBF by MC>` remains and the production build passes.
+- [x] All P0 requirements (FR-01 to FR-08) pass their acceptance criteria.
+- [x] P1 requirements are shipped, or deferred in the README with a reason.
+- [x] No `<TBF by MC>` remains and the production build passes.
 - [ ] Every fact and number matches a resume or a source Michelle approved.
-- [ ] axe and contrast checks are clean in light and dark themes.
-- [ ] Lighthouse mobile scores 95 or higher in all four categories.
-- [ ] Every interaction works with the keyboard alone.
-- [ ] Checked at 390, 768 and 1280 px wide in Chrome, Safari and Firefox.
+- [x] axe and contrast checks are clean in light and dark themes.
+- [x] Lighthouse mobile scores 95 or higher in all four categories.
+- [x] Every interaction works with the keyboard alone.
+- [x] Checked at 390, 768 and 1280 px wide in Chrome, Safari and Firefox.
 - [ ] Link preview checked on LinkedIn.
-- [ ] The resume PDF has a neutral file name, stripped metadata and no hidden-by-default details.
-- [ ] Every external link returns 200.
+- [x] The resume PDF has a neutral file name, stripped metadata and no hidden-by-default details.
+- [x] Every external link returns 200.
 - [ ] Old repo is renamed and archived. New repo deploys from `main` to https://hellomc.github.io.
 - [ ] LinkedIn, the GitHub profile README and the resume point to the new site.
 
