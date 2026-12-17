@@ -5,7 +5,11 @@ const browsers = {
   firefox: devices['Desktop Firefox'],
   webkit: devices['Desktop Safari'],
 };
-const widths = { mobile: { width: 390, height: 844 }, desktop: { width: 1280, height: 720 } };
+const widths = {
+  mobile: { width: 390, height: 844 },
+  tablet: { width: 768, height: 1024 },
+  desktop: { width: 1280, height: 720 },
+};
 
 export default defineConfig({
   testDir: 'tests/e2e',
