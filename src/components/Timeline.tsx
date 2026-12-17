@@ -53,9 +53,9 @@ export default function Timeline({ skill }: { skill: string | null }) {
                     {role.end === 'present' && <span className={styles.live} aria-hidden="true" />}
                     {formatDate(role.start)} – {formatDate(role.end)}
                   </span>
-                  {!open && <span className={styles.summary}>{role.summary}</span>}
+                  {!open && <span className={`${styles.summary} no-print`}>{role.summary}</span>}
                   <svg
-                    className={styles.chevron}
+                    className={`${styles.chevron} no-print`}
                     width="18"
                     height="18"
                     viewBox="0 0 20 20"

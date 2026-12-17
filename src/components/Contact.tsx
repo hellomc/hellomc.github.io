@@ -46,7 +46,7 @@ export default function Contact() {
           </ul>
         </div>
 
-        <div className={styles.resume}>
+        <div className={`${styles.resume} no-print`}>
           <h3 className={styles.resumeTitle}>Resume</h3>
           <p className={styles.resumeText}>
             Two pages, plain text, built to be read by people and by applicant tracking systems.

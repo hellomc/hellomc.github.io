@@ -26,7 +26,7 @@ export default function Header() {
   }
 
   return (
-    <header className={styles.header}>
+    <header className={`${styles.header} no-print`}>
       <div className={`container ${styles.inner}`}>
         <a className={styles.brand} href="#top">
           <span className={styles.mark} aria-hidden="true">

@@ -1,0 +1,243 @@
+/* FR-14: a clean, light print of the resume content, two pages or fewer. */
+@media print {
+  @page {
+    margin: 10mm 12mm;
+  }
+
+  html[data-theme] {
+    --bg: #fff;
+    --surface: #fff;
+    --surface-alt: #fff;
+    --ink: #000;
+    --ink-muted: #333;
+    --line: #bbb;
+    --accent: #06402b;
+    --accent-ink: #fff;
+    --band-pad: 10pt;
+    --text-h1: 24pt;
+    --text-h2: 15pt;
+    font-size: 8.5pt;
+  }
+
+  body {
+    line-height: 1.4;
+  }
+
+  .no-print,
+  .skip-link,
+  dialog {
+    display: none !important;
+  }
+
+  /* Every role prints with its bullets, not only the open one. */
+  [id^='role-'][hidden] {
+    display: block !important;
+  }
+
+  /* The green Contact band prints on white. */
+  #contact {
+    --ink: #000;
+    --ink-muted: #333;
+    --accent: #06402b;
+    background: none;
+    color: #000;
+  }
+
+  #contact .button {
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #000;
+    font-weight: 400;
+  }
+
+  #contact a[href^='http']::after {
+    content: ' (' attr(href) ')';
+  }
+
+  h1,
+  h2,
+  h3 {
+    margin-bottom: 4pt;
+    break-after: avoid;
+  }
+
+  /* Dense layout: no cards, rails or on-screen instructions. */
+  .container {
+    padding-inline: 0;
+  }
+
+  #about,
+  #experience h2 + p,
+  #projects h2 + p,
+  #skills h2 + p,
+  #skills .soon,
+  #experience ol::before,
+  #experience ol > li::before,
+  #experience ul[aria-label='Skills'],
+  #skills img,
+  #skills a {
+    display: none !important;
+  }
+
+  #top,
+  #experience,
+  #projects,
+  #skills {
+    min-height: 0;
+    padding-block: 6pt;
+  }
+
+  #experience ol,
+  #experience ol > li,
+  #projects ul > li,
+  #skills ul > li,
+  #skills > div:last-child {
+    --pad: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+  }
+
+  #experience ol,
+  #projects ul {
+    gap: 6pt;
+  }
+
+  #experience h3 button {
+    padding: 0 0 2pt;
+  }
+
+  #experience ol > li > div {
+    padding: 0;
+  }
+
+  #experience ul {
+    padding: 0 0 0 14pt;
+  }
+
+  /* Hero stats and project stack lines repeat facts printed elsewhere. */
+  #projects ul ul,
+  #projects img,
+  #projects li h3 + p + p,
+  #top ul {
+    display: none;
+  }
+
+  #contact p {
+    max-width: none;
+  }
+
+  /* Projects and the hero print as plain blocks; their screen grids overlap on paper. */
+  #projects ul,
+  #top {
+    display: block;
+  }
+
+  #projects ul > li {
+    display: block;
+    margin-bottom: 4pt;
+  }
+
+  #projects ul > li .eyebrow {
+    display: none;
+  }
+
+  #top h2,
+  #top p {
+    margin: 0 0 2pt;
+  }
+
+  /* Skills beside credentials, each group label on the same line as its skills. */
+  #skills {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 12pt;
+  }
+
+  #skills > div:first-child > div {
+    display: grid;
+    grid-template-columns: 10em 1fr;
+    gap: 6pt;
+    margin: 0 0 3pt;
+  }
+
+  #skills h3 {
+    margin: 0;
+    font-size: inherit;
+  }
+
+  #skills > div:last-child li {
+    padding: 0 0 3pt;
+    border: 0;
+  }
+
+  #skills button {
+    display: inline;
+    white-space: nowrap;
+    text-align: left;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+  }
+
+  #skills ul[aria-labelledby] {
+    display: block;
+  }
+
+  #skills ul[aria-labelledby] > li {
+    display: inline;
+  }
+
+  #skills ul[aria-labelledby] > li + li::before {
+    content: ' ';
+  }
+
+  /* Section eyebrows repeat the heading on paper. */
+  section > .eyebrow,
+  section > div > .eyebrow,
+  #contact .container > div > .eyebrow {
+    display: none;
+  }
+
+  #experience ol > li ul,
+  #experience ol {
+    display: block;
+  }
+
+  #experience ol > li {
+    margin-bottom: 5pt;
+  }
+
+  #projects p,
+  #projects h3,
+  #contact p {
+    margin: 0 0 2pt;
+  }
+
+  #skills ul[aria-labelledby] > li:not(:last-child)::after {
+    content: ',';
+  }
+
+  h3,
+  #projects h3 {
+    font-size: 11pt;
+  }
+
+  p {
+    margin-block: 0 2pt;
+  }
+
+  [data-uses] {
+    outline: none;
+  }
+
+  * {
+    box-shadow: none !important;
+  }
+}

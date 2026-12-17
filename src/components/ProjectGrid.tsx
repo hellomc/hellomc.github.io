@@ -50,7 +50,7 @@ export default function ProjectGrid({ skill }: { skill: string | null }) {
         Filter by topic. Open a card for the problem, approach and result.
       </p>
 
-      <div className={styles.toolbar}>
+      <div className={`${styles.toolbar} no-print`}>
         <div className={styles.filters} role="group" aria-label="Filter by topic">
           <button
             type="button"
@@ -123,7 +123,7 @@ export default function ProjectGrid({ skill }: { skill: string | null }) {
                       </li>
                     ))}
                   </ul>
-                  <span className={`text-link ${styles.cta}`} aria-hidden="true">
+                  <span className={`text-link ${styles.cta} no-print`} aria-hidden="true">
                     Read the case study →
                   </span>
                 </>
@@ -132,14 +132,14 @@ export default function ProjectGrid({ skill }: { skill: string | null }) {
               )}
             </div>
             {project.caseStudy && (
-              <div className={styles.diagram}>
+              <div className={`${styles.diagram} no-print`}>
                 <Soon value={project.caseStudy.architecture} label="Architecture diagram" />
               </div>
             )}
           </li>
         ))}
         {profile.github && (
-          <li className={`${styles.card} ${styles.github}`}>
+          <li className={`${styles.card} ${styles.github} no-print`}>
             <h3 className={styles.title}>More on GitHub</h3>
             <p className={styles.stack}>{profile.github.replace(/^https:\/\//, '')}</p>
             <a className="text-link" href={profile.github} target="_blank" rel="noopener">

@@ -15,7 +15,7 @@ export default function Hero() {
         <p className={styles.headline}>{profile.headline}</p>
         <p className={styles.subtitle}>{profile.subtitle}</p>
         <p className={styles.value}>{profile.tagline}</p>
-        <div className={styles.actions}>
+        <div className={`${styles.actions} no-print`}>
           <a className="button button-primary" href="/resume/Michelle-Adea-Resume.pdf" download>
             <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true">
               <path
@@ -48,7 +48,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className={styles.portrait}>
+      <div className={`${styles.portrait} no-print`}>
         {profile.photo && !photoFailed ? (
           <picture>
             <source media="(max-width: 1023px)" srcSet={BLANK} />
