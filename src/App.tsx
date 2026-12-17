@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import About from './components/About';
+import BuiltWith from './components/BuiltWith';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Header from './components/Header';
@@ -24,6 +25,7 @@ export default function App() {
         <Timeline skill={skill} />
         <ProjectGrid skill={skill} />
         <Skills selected={skill} onSelect={setSkill} />
+        <BuiltWith />
         <Contact />
       </main>
       <Footer />
