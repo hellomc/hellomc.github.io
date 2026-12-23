@@ -82,5 +82,6 @@ export interface Credential {
   issuer: string;
   date: string;
   url?: string;
+  verifier?: string; // defaults to Credly in Skills.tsx
   images?: Image[];
 }
