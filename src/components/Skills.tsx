@@ -66,7 +66,8 @@ export default function Skills({
               <p className={styles.date}>{c.date}</p>
               {c.url && (
                 <a className="text-link" href={c.url} target="_blank" rel="noopener">
-                  Verify<span className="visually-hidden"> {c.name}</span> on {c.verifier ?? 'Credly'}
+                  Verify<span className="visually-hidden"> {c.name}</span> on{' '}
+                  {c.verifier ?? 'Credly'}
                   <span aria-hidden="true"> ↗</span>
                 </a>
               )}
